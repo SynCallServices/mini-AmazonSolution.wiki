@@ -36,18 +36,18 @@
 
 ![image](https://user-images.githubusercontent.com/57368067/164337828-2cca354c-9a89-4c82-ae71-515ae3296f3a.png)
 
-10.5. As a side note, when reviewing other people's pull requests, click "Review changes" in order to either approve or comment on said pull request
+11. As a side note, when reviewing other people's pull requests, click "Review changes" in order to either approve or comment on said pull request
 
 ![image](https://user-images.githubusercontent.com/57368067/164338291-98e34e82-2e93-4c7a-8998-8f5121d84de4.png)
 
-11. As you can see, when at least 2 people have reviewed and approved the pull request, it is now possible to automatically merge it (as long as no conflicts are found on the changed files)
+12. As you can see, when at least 2 people have reviewed and approved the pull request, it is now possible to automatically merge it (as long as no conflicts are found on the changed files)
 
 ![image](https://user-images.githubusercontent.com/57368067/164338108-7ef7c3b3-79db-40c1-8945-e096e153f113.png)
 
-12. After having clicked "Merge pull request", you can change the title and description of the merge which will appear on the history of the branch, in which case you can the confirm the merge
+13. After having clicked "Merge pull request", you can change the title and description of the merge which will appear on the history of the branch, in which case you can the confirm the merge
 
 ![image](https://user-images.githubusercontent.com/57368067/164338687-77f12ad7-2b38-47dd-ae4e-2ad8e9ae1443.png)
 
-13. When a pull request is merged correctly, the following message should appear
+14. When a pull request is merged correctly, the following message should appear
 
 ![image](https://user-images.githubusercontent.com/57368067/164338757-4f84e6d6-31f3-48ab-ae8d-2c0bb4ec3586.png)
